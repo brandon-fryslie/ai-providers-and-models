@@ -728,7 +728,7 @@ providers:
             video: false
         endpoints:
           assistants: false
-          batch: true
+          batch: false
           chat_completions: true
           completions_legacy: false
           embeddings: false
