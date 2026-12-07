@@ -980,8 +980,8 @@ providers:
             video: false
         endpoints:
           assistants: false
-          batch: true
-          chat_completions: false
+          batch: false
+          chat_completions: true
           completions_legacy: false
           embeddings: false
           fine_tuning: false
