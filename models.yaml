@@ -212,7 +212,7 @@ providers:
         documentation_url: https://developers.openai.com/docs/models/gpt-5
         description_short: ''
         description: ''
-        status: deprecated
+        status: preview
         knowledgeCutoff: Sep 30, 2024
         context_window: 400000
         max_output_tokens: 128000
@@ -257,7 +257,7 @@ providers:
         documentation_url: https://developers.openai.com/docs/models/gpt-5-mini
         description_short: ''
         description: ''
-        status: deprecated
+        status: preview
         knowledgeCutoff: May 31, 2024
         context_window: 400000
         max_output_tokens: 128000
@@ -302,7 +302,7 @@ providers:
         documentation_url: https://developers.openai.com/docs/models/gpt-5-nano
         description_short: ''
         description: ''
-        status: deprecated
+        status: preview
         knowledgeCutoff: May 31, 2024
         context_window: 400000
         max_output_tokens: 128000
@@ -347,7 +347,7 @@ providers:
         documentation_url: https://developers.openai.com/docs/models/gpt-5-pro
         description_short: ''
         description: ''
-        status: deprecated
+        status: preview
         knowledgeCutoff: Sep 30, 2024
         context_window: 400000
         max_output_tokens: 272000
@@ -914,7 +914,7 @@ providers:
         documentation_url: https://developers.openai.com/docs/models/o3
         description_short: ''
         description: ''
-        status: deprecated
+        status: preview
         knowledgeCutoff: Jun 01, 2024
         context_window: 200000
         max_output_tokens: 100000
@@ -959,7 +959,7 @@ providers:
         documentation_url: https://developers.openai.com/docs/models/o3-pro
         description_short: ''
         description: ''
-        status: deprecated
+        status: preview
         knowledgeCutoff: Jun 01, 2024
         context_window: 200000
         max_output_tokens: 100000
@@ -1933,6 +1933,45 @@ providers:
         endpoints:
           assistants: false
           batch: true
+          chat_completions: true
+          completions_legacy: false
+          embeddings: false
+          fine_tuning: false
+          image_generation: false
+          moderation: false
+          realtime: false
+          responses: true
+          speech_generation: false
+          transcription: false
+          translation: false
+      models/gemini-transcribe-1:
+        id: models/gemini-transcribe-1
+        name: Gemini Transcribe 1
+        documentation_url: https://ai.google.dev/gemini-api/docs/models#gemini-transcribe-1
+        description_short: Gemini Transcribe 1
+        description: Gemini Transcribe 1
+        status: general-availability
+        knowledge_cutoff: ''
+        context_window: 1048576
+        max_output_tokens: 262144
+        validated: false
+        pricing:
+          input_per_million: 0
+          output_per_million: 0
+        modalities:
+          input:
+            text: true
+            image: true
+            audio: true
+            video: true
+          output:
+            text: true
+            image: false
+            audio: false
+            video: false
+        endpoints:
+          assistants: false
+          batch: false
           chat_completions: true
           completions_legacy: false
           embeddings: false
