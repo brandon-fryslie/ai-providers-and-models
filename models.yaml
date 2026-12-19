@@ -1362,6 +1362,45 @@ providers:
           speech_generation: false
           transcription: false
           translation: false
+      models/gemini-4-helium:
+        id: models/gemini-4-helium
+        name: Gemini 4 Helium
+        documentation_url: https://ai.google.dev/gemini-api/docs/models#gemini-4-helium
+        description_short: Gemini 4 Helium
+        description: Gemini 4 Helium
+        status: general-availability
+        knowledge_cutoff: ''
+        context_window: 1048576
+        max_output_tokens: 65536
+        validated: false
+        pricing:
+          input_per_million: 0
+          output_per_million: 0
+        modalities:
+          input:
+            text: true
+            image: true
+            audio: true
+            video: true
+          output:
+            text: true
+            image: false
+            audio: false
+            video: false
+        endpoints:
+          assistants: false
+          batch: true
+          chat_completions: true
+          completions_legacy: false
+          embeddings: false
+          fine_tuning: false
+          image_generation: false
+          moderation: false
+          realtime: false
+          responses: true
+          speech_generation: false
+          transcription: false
+          translation: false
       models/gemini-4-hydrogen:
         id: models/gemini-4-hydrogen
         name: Gemini 4 Hydrogen
@@ -1407,6 +1446,45 @@ providers:
         documentation_url: https://ai.google.dev/gemini-api/docs/models#gemini-4-neon
         description_short: Gemini 4 Neon
         description: Gemini 4 Neon
+        status: general-availability
+        knowledge_cutoff: ''
+        context_window: 1048576
+        max_output_tokens: 65536
+        validated: false
+        pricing:
+          input_per_million: 0
+          output_per_million: 0
+        modalities:
+          input:
+            text: true
+            image: true
+            audio: true
+            video: true
+          output:
+            text: true
+            image: false
+            audio: false
+            video: false
+        endpoints:
+          assistants: false
+          batch: true
+          chat_completions: true
+          completions_legacy: false
+          embeddings: false
+          fine_tuning: false
+          image_generation: false
+          moderation: false
+          realtime: false
+          responses: true
+          speech_generation: false
+          transcription: false
+          translation: false
+      models/gemini-helium:
+        id: models/gemini-helium
+        name: Gemini Helium
+        documentation_url: https://ai.google.dev/gemini-api/docs/models#gemini-helium
+        description_short: Gemini Helium
+        description: Gemini Helium
         status: general-availability
         knowledge_cutoff: ''
         context_window: 1048576
