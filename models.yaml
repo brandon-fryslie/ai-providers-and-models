@@ -37,7 +37,7 @@ providers:
             audio: false
             video: false
         endpoints:
-          assistants: true
+          assistants: false
           batch: true
           chat_completions: true
           completions_legacy: false
@@ -82,7 +82,7 @@ providers:
             audio: false
             video: false
         endpoints:
-          assistants: true
+          assistants: false
           batch: true
           chat_completions: true
           completions_legacy: false
@@ -131,7 +131,7 @@ providers:
             audio: false
             video: false
         endpoints:
-          assistants: true
+          assistants: false
           batch: true
           chat_completions: true
           completions_legacy: false
@@ -187,7 +187,7 @@ providers:
             audio: false
             video: false
         endpoints:
-          assistants: true
+          assistants: false
           batch: true
           chat_completions: true
           completions_legacy: false
