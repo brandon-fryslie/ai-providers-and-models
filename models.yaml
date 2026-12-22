@@ -2101,14 +2101,14 @@ providers:
           speech_generation: false
           transcription: false
           translation: false
-      claude-opus-5-5:
-        id: claude-opus-5-5
-        name: claude-opus-5-5
+      claude-opus-5-6:
+        id: claude-opus-5-6
+        name: claude-opus-5-6
         documentation_url: https://docs.anthropic.com/en/docs/about-claude/models
         description_short: ''
         description: ''
         status: general-availability
-        knowledge_cutoff: Jun 2026
+        knowledge_cutoff: Oct 2026
         context_window: 1000000
         max_output_tokens: 128000
         validated: false
@@ -2140,14 +2140,14 @@ providers:
           speech_generation: false
           transcription: false
           translation: false
-      claude-sonnet-5-5:
-        id: claude-sonnet-5-5
-        name: claude-sonnet-5-5
+      claude-sonnet-5-6:
+        id: claude-sonnet-5-6
+        name: claude-sonnet-5-6
         documentation_url: https://docs.anthropic.com/en/docs/about-claude/models
         description_short: ''
         description: ''
         status: general-availability
-        knowledge_cutoff: Jun 2026
+        knowledge_cutoff: Oct 2026
         context_window: 1000000
         max_output_tokens: 128000
         validated: false
